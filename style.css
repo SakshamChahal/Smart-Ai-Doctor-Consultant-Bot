@@ -1,0 +1,214 @@
+/* ================= BACKGROUND ================= */
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#f3cece,#beeddc);
+    min-height:100vh;
+}
+
+/* Center layout */
+
+.section-center{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:35px;
+    width:100%;
+    max-width:550px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+/* ================= HEADING ================= */
+
+h3{
+    font-weight:700;
+    text-align:center;
+    margin-bottom:25px;
+    color:#395f85;
+}
+
+/* ================= INPUTS & TEXTAREA ================= */
+
+input,
+select,
+textarea{
+    border-radius:12px !important;
+    border:1px solid #898f96 !important;
+    padding:12px !important;
+    transition:0.3s;
+}
+
+textarea{
+    resize:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#4a90e2 !important;
+    box-shadow:0 0 0 3px rgba(74,144,226,0.15) !important;
+}
+
+/* ================= BUTTON ================= */
+
+.btn-main{
+    background:#4a90e2;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:10px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-main:hover{
+    background:#3b7ad1;
+    transform:translateY(-2px);
+    box-shadow:0 6px 15px rgba(74,144,226,0.25);
+}
+
+
+/* ================= AI RECOMMENDATION CARD ================= */
+
+#result{
+    margin-top:20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:18px;
+    border-radius:16px;
+
+    /* Soft medical gradient */
+    background: linear-gradient(135deg,#eef6ff,#f7fbff);
+
+    border:1px solid rgba(74,144,226,0.15);
+    box-shadow:0 10px 25px rgba(74,144,226,0.08);
+
+    animation: fadeIn 0.4s ease forwards;
+    opacity:0;
+}
+
+#result::before{
+    content:"🤖";
+    font-size:24px;
+    background: linear-gradient(135deg,#dceeff,#f0f7ff);
+    padding:12px;
+    border-radius:50%;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+#result span{
+    font-weight:600;
+    color:#2c3e50;
+}
+
+#result b{
+    color:#2c3e50;
+    font-size:16px;
+}
+
+@keyframes fadeIn{
+    from{
+        transform:translateY(-8px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+/* ================= DOCTOR CARDS ================= */
+
+.doctor-container{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:20px;
+}
+
+.doctor-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 16px;
+    border-radius:12px;
+    border:1px solid #e2ecf7;
+    background:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.doctor-card:hover{
+    background:#f3f8ff;
+}
+
+.doctor-name{
+    font-weight:600;
+    font-size:15px;
+}
+
+.doctor-exp{
+    font-size:14px;
+    color:#6b7c93;
+}
+
+/* Selected doctor */
+
+.active-doctor{
+    border:2px solid #4a90e2;
+    background:#f0f7ff;
+}
+
+/* ================= TIME SLOT ================= */
+
+.time-slots{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:10px;
+}
+
+.time-btn{
+    padding:8px 14px;
+    border-radius:8px;
+    border:1px solid #4a90e2;
+    background:white;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:14px;
+}
+
+.time-btn:hover{
+    background:#f0f7ff;
+}
+
+.time-btn.active{
+    background:#4a90e2;
+    color:white;
+}
+
+/* ================= CONFIRMATION PAGE ================= */
+
+#slipContent p{
+    font-size:15px;
+    margin-bottom:8px;
+}
+
+hr{
+    margin:15px 0;
+}
